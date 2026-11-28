@@ -10,13 +10,7 @@ HW_2 Readme file
 
 解释：
 
-	TIM1频率为72MHz，PSC = 72 - 1, ARR = 20000 - 1;
-	SG90舵机占空比2.5%~12.5%， 换算公式：
-	$$
-	CCR = \left(0.025 + (0.125 - 0.025)
-	\times \frac{\theta}{180^\circ}\right)
-	\times (ARR + 1)
-	$$
+	CCR = (0.025 * (0.125 - 0.025) * θ/180°)*(ARR + 1)
 
 作业三：
 
@@ -32,7 +26,4 @@ HW_2 Readme file
 
 解释：
 
-	$$
-	\theta = (180^\circ - 0^\circ)
-	\times \frac{ADC_{Value}}{4095}
-	$$
+	θ = (180° - 0°)*ADC_Value / 4095
