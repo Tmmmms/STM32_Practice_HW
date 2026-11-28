@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"task5_servorcontrol\startup_stm32f103xb.o"
+"task5_servorcontrol\main.o"
+"task5_servorcontrol\gpio.o"
+"task5_servorcontrol\adc.o"
+"task5_servorcontrol\tim.o"
+"task5_servorcontrol\stm32f1xx_it.o"
+"task5_servorcontrol\stm32f1xx_hal_msp.o"
+"task5_servorcontrol\stm32f1xx_hal_gpio_ex.o"
+"task5_servorcontrol\stm32f1xx_hal_adc.o"
+"task5_servorcontrol\stm32f1xx_hal_adc_ex.o"
+"task5_servorcontrol\stm32f1xx_hal.o"
+"task5_servorcontrol\stm32f1xx_hal_rcc.o"
+"task5_servorcontrol\stm32f1xx_hal_rcc_ex.o"
+"task5_servorcontrol\stm32f1xx_hal_gpio.o"
+"task5_servorcontrol\stm32f1xx_hal_dma.o"
+"task5_servorcontrol\stm32f1xx_hal_cortex.o"
+"task5_servorcontrol\stm32f1xx_hal_pwr.o"
+"task5_servorcontrol\stm32f1xx_hal_flash.o"
+"task5_servorcontrol\stm32f1xx_hal_flash_ex.o"
+"task5_servorcontrol\stm32f1xx_hal_exti.o"
+"task5_servorcontrol\stm32f1xx_hal_tim.o"
+"task5_servorcontrol\stm32f1xx_hal_tim_ex.o"
+"task5_servorcontrol\system_stm32f1xx.o"
+--strict --scatter "Task5_ServorControl\Task5_ServorControl.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Task5_ServorControl.map" -o Task5_ServorControl\Task5_ServorControl.axf

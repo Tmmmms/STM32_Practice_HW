@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"adc_lightsensor\startup_stm32f103xb.o"
+"adc_lightsensor\main.o"
+"adc_lightsensor\gpio.o"
+"adc_lightsensor\adc.o"
+"adc_lightsensor\tim.o"
+"adc_lightsensor\stm32f1xx_it.o"
+"adc_lightsensor\stm32f1xx_hal_msp.o"
+"adc_lightsensor\stm32f1xx_hal_gpio_ex.o"
+"adc_lightsensor\stm32f1xx_hal_adc.o"
+"adc_lightsensor\stm32f1xx_hal_adc_ex.o"
+"adc_lightsensor\stm32f1xx_hal.o"
+"adc_lightsensor\stm32f1xx_hal_rcc.o"
+"adc_lightsensor\stm32f1xx_hal_rcc_ex.o"
+"adc_lightsensor\stm32f1xx_hal_gpio.o"
+"adc_lightsensor\stm32f1xx_hal_dma.o"
+"adc_lightsensor\stm32f1xx_hal_cortex.o"
+"adc_lightsensor\stm32f1xx_hal_pwr.o"
+"adc_lightsensor\stm32f1xx_hal_flash.o"
+"adc_lightsensor\stm32f1xx_hal_flash_ex.o"
+"adc_lightsensor\stm32f1xx_hal_exti.o"
+"adc_lightsensor\stm32f1xx_hal_tim.o"
+"adc_lightsensor\stm32f1xx_hal_tim_ex.o"
+"adc_lightsensor\system_stm32f1xx.o"
+--strict --scatter "ADC_LightSensor\ADC_LightSensor.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ADC_LightSensor.map" -o ADC_LightSensor\ADC_LightSensor.axf

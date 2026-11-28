@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"task3_adcmeasure\startup_stm32f103xb.o"
+"task3_adcmeasure\main.o"
+"task3_adcmeasure\gpio.o"
+"task3_adcmeasure\adc.o"
+"task3_adcmeasure\stm32f1xx_it.o"
+"task3_adcmeasure\stm32f1xx_hal_msp.o"
+"task3_adcmeasure\stm32f1xx_hal_gpio_ex.o"
+"task3_adcmeasure\stm32f1xx_hal_adc.o"
+"task3_adcmeasure\stm32f1xx_hal_adc_ex.o"
+"task3_adcmeasure\stm32f1xx_hal.o"
+"task3_adcmeasure\stm32f1xx_hal_rcc.o"
+"task3_adcmeasure\stm32f1xx_hal_rcc_ex.o"
+"task3_adcmeasure\stm32f1xx_hal_gpio.o"
+"task3_adcmeasure\stm32f1xx_hal_dma.o"
+"task3_adcmeasure\stm32f1xx_hal_cortex.o"
+"task3_adcmeasure\stm32f1xx_hal_pwr.o"
+"task3_adcmeasure\stm32f1xx_hal_flash.o"
+"task3_adcmeasure\stm32f1xx_hal_flash_ex.o"
+"task3_adcmeasure\stm32f1xx_hal_exti.o"
+"task3_adcmeasure\system_stm32f1xx.o"
+--strict --scatter "Task3_ADCMeasure\Task3_ADCMeasure.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Task3_ADCMeasure.map" -o Task3_ADCMeasure\Task3_ADCMeasure.axf

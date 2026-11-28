@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"task1_buttondebounce_modeswitch\startup_stm32f103xb.o"
+"task1_buttondebounce_modeswitch\main.o"
+"task1_buttondebounce_modeswitch\gpio.o"
+"task1_buttondebounce_modeswitch\tim.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_it.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_msp.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_gpio_ex.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_tim.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_tim_ex.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_rcc.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_rcc_ex.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_gpio.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_dma.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_cortex.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_pwr.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_flash.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_flash_ex.o"
+"task1_buttondebounce_modeswitch\stm32f1xx_hal_exti.o"
+"task1_buttondebounce_modeswitch\system_stm32f1xx.o"
+--strict --scatter "Task1_ButtonDebounce_ModeSwitch\Task1_ButtonDebounce_ModeSwitch.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Task1_ButtonDebounce_ModeSwitch.map" -o Task1_ButtonDebounce_ModeSwitch\Task1_ButtonDebounce_ModeSwitch.axf

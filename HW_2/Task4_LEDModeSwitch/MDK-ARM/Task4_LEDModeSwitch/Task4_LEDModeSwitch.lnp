@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"task4_ledmodeswitch\startup_stm32f103xb.o"
+"task4_ledmodeswitch\main.o"
+"task4_ledmodeswitch\gpio.o"
+"task4_ledmodeswitch\tim.o"
+"task4_ledmodeswitch\stm32f1xx_it.o"
+"task4_ledmodeswitch\stm32f1xx_hal_msp.o"
+"task4_ledmodeswitch\stm32f1xx_hal_gpio_ex.o"
+"task4_ledmodeswitch\stm32f1xx_hal_tim.o"
+"task4_ledmodeswitch\stm32f1xx_hal_tim_ex.o"
+"task4_ledmodeswitch\stm32f1xx_hal.o"
+"task4_ledmodeswitch\stm32f1xx_hal_rcc.o"
+"task4_ledmodeswitch\stm32f1xx_hal_rcc_ex.o"
+"task4_ledmodeswitch\stm32f1xx_hal_gpio.o"
+"task4_ledmodeswitch\stm32f1xx_hal_dma.o"
+"task4_ledmodeswitch\stm32f1xx_hal_cortex.o"
+"task4_ledmodeswitch\stm32f1xx_hal_pwr.o"
+"task4_ledmodeswitch\stm32f1xx_hal_flash.o"
+"task4_ledmodeswitch\stm32f1xx_hal_flash_ex.o"
+"task4_ledmodeswitch\stm32f1xx_hal_exti.o"
+"task4_ledmodeswitch\system_stm32f1xx.o"
+--strict --scatter "Task4_LEDModeSwitch\Task4_LEDModeSwitch.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Task4_LEDModeSwitch.map" -o Task4_LEDModeSwitch\Task4_LEDModeSwitch.axf
