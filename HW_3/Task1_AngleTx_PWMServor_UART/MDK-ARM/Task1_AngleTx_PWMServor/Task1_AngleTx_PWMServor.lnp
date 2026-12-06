@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"task1_angletx_pwmservor\startup_stm32f103xb.o"
+"task1_angletx_pwmservor\main.o"
+"task1_angletx_pwmservor\gpio.o"
+"task1_angletx_pwmservor\tim.o"
+"task1_angletx_pwmservor\usart.o"
+"task1_angletx_pwmservor\stm32f1xx_it.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_msp.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_gpio_ex.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_tim.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_tim_ex.o"
+"task1_angletx_pwmservor\stm32f1xx_hal.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_rcc.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_rcc_ex.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_gpio.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_dma.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_cortex.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_pwr.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_flash.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_flash_ex.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_exti.o"
+"task1_angletx_pwmservor\stm32f1xx_hal_uart.o"
+"task1_angletx_pwmservor\system_stm32f1xx.o"
+"task1_angletx_pwmservor\crcs.o"
+--strict --scatter "Task1_AngleTx_PWMServor\Task1_AngleTx_PWMServor.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Task1_AngleTx_PWMServor.map" -o Task1_AngleTx_PWMServor\Task1_AngleTx_PWMServor.axf
